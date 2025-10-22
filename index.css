@@ -1,0 +1,166 @@
+/**/
+* {
+   font-family: "Comic Sans MS", "Comic Sans", cursive; 
+}
+
+body {
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+/**/
+header {
+    background-color: #4682b4;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    left: 0;
+    top: 0;
+}
+/**/
+nav {
+    display: flex;
+    justify-content: space-between;
+    font: 16px;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    width: 90%;
+    margin: 0 auto;   
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+/**/
+main {
+    padding-top: 60px;
+    display: grid;
+    grid-template-columns:  1fr 3fr;
+    grid-template-rows: 1fr 60px;
+    
+}
+/**/
+#container-church-info {
+    padding-top: 10px;
+    padding-bottom: 40px;
+    width: 300px;
+    padding-left: -20px;
+    height: 200px;
+}
+/**/
+#HuellImgContainer {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 40px;
+    padding-left: 60px;
+}
+
+#HuellImgContainer img {
+    width: 420px;
+    height: auto;
+    
+}
+/**/
+#logoImg {
+    width: 650px;
+    margin-left: -40px;
+}
+
+@media screen and (max-width: 1040px) {
+    main #logo {
+        width: 530px;
+    }
+}
+/**/
+#textPleaseDonate {
+    width: 400px;
+}
+/**/
+#churchImg {
+    width: 160px;
+    height: 200px;
+    padding-left: 40px;
+}
+
+/**/
+.bolder {
+    font-weight: bolder;
+}
+.morePx {
+    font-size: 20px;
+}
+
+#containerRightInfo {
+    display: block;
+    width: 300px;
+    padding-left: 40px;
+}
+
+#donate {
+    background-color: #27b722;
+    color: white;
+    width: 170px;
+    font-weight: bold;
+    font-size: 1.4em;
+    border: none;
+    padding: 6px
+}
+
+#sumDonate {
+    background-color: #4682b4;
+    color: white;
+    width: 158px;
+    font-weight: bold;
+    font-size: 1.4em;
+    border: none;
+    padding: 6px;
+    text-align: center;
+}
+
+#containerDonate {
+    text-align: center;
+}
+
+
+#containerSumDonate {
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+    margin-left: -17px;
+}
+
+#dollar {
+    display: block;
+    padding-top: 7px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #4682b4;
+    margin-right: 5px;
+}
+
+.PlsDonate {
+    color: #4682b4;
+    font-size: 1.8em;
+    font-weight: bold;
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+
+footer {
+    text-align: center;
+    color: #939598;
+    font-family: "Comic Sans MS", 'Architects Daughter', "trebuchet ms", verdana, sans-serif;
+    font-size: 0.7em;
+    margin: 0;
+    padding: 0;
+    padding-top: 30px;
+    height: 60px;
+    padding-bottom: 80px;
+}
+
+footer a {
+    color: #939598;
+}
